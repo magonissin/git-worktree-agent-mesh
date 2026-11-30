@@ -7,3 +7,4 @@ certs/
 venv/
 .venv/
 *.log
+.export_manifest.json
