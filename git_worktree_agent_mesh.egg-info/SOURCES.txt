@@ -1,0 +1,12 @@
+LICENSE
+README.md
+pyproject.toml
+git_worktree_agent_mesh/__init__.py
+git_worktree_agent_mesh/cli.py
+git_worktree_agent_mesh/manager.py
+git_worktree_agent_mesh.egg-info/PKG-INFO
+git_worktree_agent_mesh.egg-info/SOURCES.txt
+git_worktree_agent_mesh.egg-info/dependency_links.txt
+git_worktree_agent_mesh.egg-info/entry_points.txt
+git_worktree_agent_mesh.egg-info/top_level.txt
+tests/test_mesh.py

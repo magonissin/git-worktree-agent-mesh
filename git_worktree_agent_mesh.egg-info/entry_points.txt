@@ -1,0 +1,2 @@
+[console_scripts]
+git-worktree = git_worktree_agent_mesh.cli:main
